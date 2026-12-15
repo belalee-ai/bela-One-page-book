@@ -20,17 +20,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: python scripts/booktool.py preflight
-      - run: python scripts/test_booktool.py
-      - run: python scripts/test_ebook_import.py
-      - run: node scripts/test_state.cjs
-      - run: node scripts/test_annotations.cjs
-      - run: python scripts/test_reader_server.py
-      - run: python scripts/booktool.py render examples/guide.json --source examples/source.json --review examples/review.json --out demo
-      - run: python scripts/booktool.py render examples/reader/guide.json --source examples/reader/source.json --review examples/reader/review.json --out demo-reader
+      - run: python skills/bela-one-page-book/scripts/booktool.py preflight
+      - run: python tests/test_booktool.py
+      - run: python tests/test_ebook_import.py
+      - run: node tests/test_state.cjs
+      - run: node tests/test_annotations.cjs
+      - run: python tests/test_reader_server.py
+      - run: python skills/bela-one-page-book/scripts/booktool.py render examples/guide.json --source examples/source.json --review examples/review.json --out demo
+      - run: python skills/bela-one-page-book/scripts/booktool.py render examples/reader/guide.json --source examples/reader/source.json --review examples/reader/review.json --out demo-reader
       - run: npm audit --prefix vendor --omit=dev --audit-level=high
-      - run: python distributions/redskill/scripts/test_booktool.py
-      - run: python distributions/redskill/scripts/test_ebook_import.py
-      - run: node distributions/redskill/scripts/test_state.cjs
-      - run: node distributions/redskill/scripts/test_annotations.cjs
-      - run: python distributions/redskill/scripts/test_reader_server.py

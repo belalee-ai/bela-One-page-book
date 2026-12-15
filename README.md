@@ -18,7 +18,7 @@
 
 **第一次用，按下面的“安装 → 上传 → 生成 → 打开”走就可以。** 现在是 0.3 试用版，生成需要支持 Skill、文件读取和程序运行的 AI 助手；文字导览可以单独打开；原书阅读与划线使用完整交付目录里的本地启动工具。
 
-[开始安装](INSTALL.md) · [看截图](docs/screenshots.md) · [详细使用方法](docs/usage.md) · [测试结果](TESTING.md)
+[开始安装](docs/INSTALL.md) · [看截图](docs/screenshots.md) · [详细使用方法](docs/usage.md) · [测试结果](docs/TESTING.md)
 
 ## 为什么做一页读书
 
@@ -40,7 +40,7 @@
 
 现在 PDF、EPUB、MOBI、TXT 和 Markdown 都可以在交付网页里打开原书并划线、标重点、写笔记。PDF 保留分页；其他格式是文字阅读版，按章节或片段显示。返回导览后集中回看摘录，默认显示最近 4 条，支持展开、收起，并按最近修改时间排序。马蒂斯主题的回原文按钮是淡紫色，点击和展开保留柔和过渡。
 
-[原书标注怎么用](docs/pdf-annotations.md) · [0.3 更新与检查](docs/release-0.3.md) · [小红书 REDSkill 候选版](https://github.com/belalee-ai/bela-One-page-book/tree/main/distributions/redskill)
+[原书标注怎么用](docs/pdf-annotations.md) · [0.3 更新与检查](docs/release-0.3.md) · [标准 Skill 目录](skills/bela-one-page-book/SKILL.md)
 
 ### 在 PDF 里标重点、写笔记
 
@@ -72,7 +72,7 @@ https://github.com/belalee-ai/bela-One-page-book
 npx skills add belalee-ai/bela-One-page-book --skill bela-one-page-book --global
 ```
 
-已提供 [Claude Code、Cursor、Codex 的专用命令，以及 WorkBuddy 的安装请求和入口](INSTALL.md)。命令使用 [Vercel 的 Skills 安装工具](https://github.com/vercel-labs/skills)，需要 Node.js/npm、Git 和可用网络；能安装不等于每款工具都已通过完整生成实测。
+已提供 [Claude Code、Cursor、Codex 的专用命令，以及 WorkBuddy 的安装请求和入口](docs/INSTALL.md)。命令使用 [Vercel 的 Skills 安装工具](https://github.com/vercel-labs/skills)，需要 Node.js/npm、Git 和可用网络；能安装不等于每款工具都已通过完整生成实测。
 
 **仓库已公开。** 可以直接查看、下载或按上面的指令安装，无需向作者申请 GitHub 访问权限。
 
@@ -80,7 +80,7 @@ npx skills add belalee-ai/bela-One-page-book --skill bela-one-page-book --global
 
 **电脑生成，桌面 Chrome / Edge 阅读。** Windows 建议用 Windows 11；Mac 和 Linux 使用仍受支持、可以运行当前浏览器的系统。生成需要能读文件和运行 Python 的 AI 助手，阅读成品只需要浏览器。
 
-Safari、手机和平板可尝试，但便携版还未完成这些环境的实测。三系统脚本检查通过不等于浏览器都已验证。[查看系统选择、打开步骤与记录保存说明](INSTALL.md#用什么系统和浏览器)。
+Safari、手机和平板可尝试，但便携版还未完成这些环境的实测。三系统脚本检查通过不等于浏览器都已验证。[查看系统选择、打开步骤与记录保存说明](docs/INSTALL.md#用什么系统和浏览器)。
 
 ## 它会帮你整理什么
 
@@ -172,7 +172,7 @@ Safari、手机和平板可尝试，但便携版还未完成这些环境的实�
 
 让助手安装，或在终端运行上面的命令。安装通常只做一次，以后换书不用重装。装好后开启新对话，请助手“使用 bela-one-page-book，先用自带示例生成网页”。
 
-遇到工具不支持、权限或环境问题，见 [安装与排错说明](INSTALL.md)。手动下载 ZIP 仅作为备用方式。
+遇到工具不支持、权限或环境问题，见 [安装与排错说明](docs/INSTALL.md)。手动下载 ZIP 仅作为备用方式。
 
 ### 2. 把书上传到助手对话里
 
@@ -242,7 +242,7 @@ Safari、手机和平板可尝试，但便携版还未完成这些环境的实�
 
 </details>
 
-想看“每一步用了什么能力”，见 [能力流程图](references/workflow.md)。
+想看“每一步用了什么能力”，见 [能力流程图](skills/bela-one-page-book/references/workflow.md)。
 
 ## 截图怎么看
 
@@ -279,7 +279,7 @@ Safari、手机和平板可尝试，但便携版还未完成这些环境的实�
 
 0.1 历史版本的 Windows、Linux、macOS 基础自动检查已通过，包含环境检测、转换相关测试、记录逻辑和示例网页生成。[查看运行记录](https://github.com/belalee-ai/bela-One-page-book/actions/runs/35559536928)
 
-0.3 已在 macOS 内置 Chromium 打开原创 TXT 阅读版，自动测试覆盖多格式提取及服务边界；PDF 标注与恢复沿用 0.2 实测。真实厚书完整流程和其他浏览器仍待补充。[测试状态](TESTING.md) 里会保留具体范围。
+0.3 已在 macOS 内置 Chromium 打开原创 TXT 阅读版，自动测试覆盖多格式提取及服务边界；PDF 标注与恢复沿用 0.2 实测。真实厚书完整流程和其他浏览器仍待补充。[测试状态](docs/TESTING.md) 里会保留具体范围。
 
 书籍由你选择的助手处理，遵循该助手的数据规则；成品网页本身没有上传正文或调用模型的代码。分享这个 Skill 不需要附上你的私人书籍、阅读记录或账号信息。
 
@@ -302,7 +302,11 @@ Safari、手机和平板可尝试，但便携版还未完成这些环境的实�
 
 ### PDF 阅读组件
 
-感谢 [Mozilla PDF.js](https://github.com/mozilla/pdf.js)。0.2 随包包含 6.2.108 阅读资源及原许可证，来源与完整性记录见 `assets/reader/pdfjs/VERSION`，依赖锁定记录见 `vendor/`。
+感谢 [Mozilla PDF.js](https://github.com/mozilla/pdf.js)。0.2 随包包含 6.2.108 阅读资源及原许可证，来源与完整性记录见 `skills/bela-one-page-book/assets/reader/pdfjs/VERSION`，依赖锁定记录见 `vendor/`。
+
+## 更新记录
+
+- **2026-12-14（Skill 格式规范化）**：按 Agent Skills 标准将可安装 Skill 收拢到 `skills/bela-one-page-book/`（仅含 `SKILL.md`、`assets/`、`references/`、`scripts/` 三个运行时脚本），将 `INSTALL.md`、`TESTING.md` 归入 `docs/`，开发测试与打包脚本归入根目录 `tests/`，移除非标准 `agents/openai.yaml` 与冗余 `distributions/redskill/` 副本，全量 CI 测试与隔离安装回测通过。
 
 ## 更新记录
 

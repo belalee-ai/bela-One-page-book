@@ -16,4 +16,4 @@
 
 Windows、Linux 的实际桌面浏览器交互、桌面 Chrome/Edge/Safari 的完整交互、手机触屏、Calibre 兜底转换、扫描 OCR、更多真实厚书的逐章出处核对。自动提取成功不等于导览内容已经可靠，需要继续按 Skill 的阅读和核对流程完成。
 
-[原书标注操作](pdf-annotations.md) · [完整测试历史](../TESTING.md)
+[原书标注操作](pdf-annotations.md) · [完整测试历史](TESTING.md)

@@ -8,7 +8,7 @@
 
 Turn long books (PDF, EPUB, MOBI, TXT, Markdown) into a calm, interactive **one-page reading web app** with a structured overview, expandable mind map, verifiable quotes with page/chapter citations, a tailored reading roadmap, and built-in original-text highlighting & notes.
 
-[Install Guide](INSTALL.md) · [All Screenshots](docs/screenshots.md) · [Detailed Usage](docs/usage.md) · [Test Matrix](TESTING.md) · [v0.3 Notes](docs/release-0.3.md)
+[Install Guide](docs/INSTALL.md) · [All Screenshots](docs/screenshots.md) · [Detailed Usage](docs/usage.md) · [Test Matrix](docs/TESTING.md) · [v0.3 Notes](docs/release-0.3.md)
 
 ---
 
@@ -91,5 +91,6 @@ npx skills add belalee-ai/bela-One-page-book --skill bela-one-page-book --global
 
 ## Changelog
 
+- **2026-12-14 (Agent Skills Standardization)**: Consolidated the installable skill cleanly under `skills/bela-one-page-book/` (only `SKILL.md`, `assets/`, `references/`, and 3 runtime scripts), moved `INSTALL.md`/`TESTING.md` into `docs/` and dev tests into `tests/`, removed `agents/openai.yaml` and duplicate `distributions/redskill/`, and verified all automated CI tests & CLI install.
 - **2026-12-14**: Added English `README.en.md`, language toggle, and updated repository status banner (removed outdated 404 link to `bela-skills`).
 - **2026-09-23**: Released v0.3 with multi-format original-book reader & highlighting (PDF/EPUB/MOBI/TXT/MD) and automated cross-platform CI checks.
