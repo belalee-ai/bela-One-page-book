@@ -1,7 +1,8 @@
-<!-- bela-skills-migration -->
-> 本仓库的相关 Skill 已收录到 [Bela Skills](https://github.com/belalee-ai/bela-skills)。推荐用 `npx skills add belalee-ai/bela-skills` 安装。
->
-> 合集入口为 [`bela-one-page-book`](https://github.com/belalee-ai/bela-skills/tree/main/bela-one-page-book)。当前仓库保留旧版文档、链接和提交历史。
+<p align="center">
+  <strong>简体中文</strong> · <a href="./README.en.md">English</a>
+</p>
+
+> **独立维护仓库**：本仓库是「一页读书 (`bela-one-page-book`)」的现行主仓库（2026-12-12 起 [Bela Skills](https://github.com/belalee-ai/bela-skills) 主分支已精简，本 Skill 回到本仓库独立维护），请直接通过 `npx skills add belalee-ai/bela-One-page-book --skill bela-one-page-book` 安装。
 
 # bela-One-page-book · 一页读书
 
@@ -302,3 +303,8 @@ Safari、手机和平板可尝试，但便携版还未完成这些环境的实�
 ### PDF 阅读组件
 
 感谢 [Mozilla PDF.js](https://github.com/mozilla/pdf.js)。0.2 随包包含 6.2.108 阅读资源及原许可证，来源与完整性记录见 `assets/reader/pdfjs/VERSION`，依赖锁定记录见 `vendor/`。
+
+## 更新记录
+
+- **2026-12-14**：新增英文版 [README.en.md](./README.en.md) 与顶部中英文切换，更新维护入口说明（移除已失效的 `bela-skills` 404 迁移横幅，明确本仓库为现行主安装源）。
+- **2026-09-23**：v0.3 试用版上线，新增 PDF / EPUB / MOBI / TXT / Markdown 多格式原书阅读、划线标注与跨平台自动校验工作流。
